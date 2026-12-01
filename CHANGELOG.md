@@ -9,6 +9,14 @@ share a version number because the wrapper mirrors the pipeline's workflow and p
 
 ## [Unreleased]
 
+## [26.12] - 2026-12-01
+
+Paired with pipeline 26.12, which changes no workflow or parameter definition, so the commands and their options are as in 26.11.
+
+### Changed
+
+- `install.sh` falls back to pipeline 26.12 instead of 26.11 when the GitHub API cannot be reached to look up the latest release.
+
 ## [26.11] - 2026-11-10
 
 Paired with pipeline 26.11.
@@ -120,7 +128,9 @@ not 25 major versions.
 - Documentation improvements and fixes
 - Various bugfixes throughout development
 
-[Unreleased]: https://github.com/schirmer-lab/metagear-tools/compare/26.09...HEAD
+[Unreleased]: https://github.com/schirmer-lab/metagear-tools/compare/26.12...HEAD
+[26.12]: https://github.com/schirmer-lab/metagear-tools/releases/tag/26.12
+[26.11]: https://github.com/schirmer-lab/metagear-tools/releases/tag/26.11
 [26.09]: https://github.com/schirmer-lab/metagear-tools/releases/tag/26.09
 [1.0.1]: https://github.com/schirmer-lab/metagear/releases/tag/v1.0.1
 [1.0.0]: https://github.com/schirmer-lab/metagear/releases/tag/v1.0.0
